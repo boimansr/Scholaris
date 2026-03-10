@@ -1,0 +1,5 @@
+{
+  "name": "Scholaris",
+  "description": "A premium, minimalist school management portal for students and faculty.",
+  "requestFramePermissions": ["camera"]
+}
